@@ -309,7 +309,7 @@ The included NGINX procedure demonstrates how to deploy an application, scale it
 
 ## Author
 
-**Name:** Nidhi Dharwad  
-**Programme:** B.E. – Computer Science and Artificial Intelligence (CS-AI)  
+**Name:** Shreenidhi Dharwad  
+**Programme:** 3rd year B.E. – Computer Science and Artificial Intelligence (CS-AI)  
 **Institution:** KLE Technological University, Hubballi, Karnataka, India  
 **Year:** 2026
